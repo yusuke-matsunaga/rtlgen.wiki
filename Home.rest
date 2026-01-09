@@ -1,3 +1,5 @@
+https://github.com/yusuke-matsunaga/rtlgen/docs/index.html
+
 rtlgen の使い方
 ===================
 
